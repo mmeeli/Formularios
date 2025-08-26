@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Formularios</h1>
+    <h2>Input</h2>
+    <p>Nos sirve para introducir valores. Es decir, entrada de datos </p>
+    <p> Tenemos diferentes inputs, cada uno depende del dato a ingresar. </p>
+
+    <p>Tipo de entrada </p>
+    <h3>
+        Atributo type
+    </h3>
+    <p>
+        Definir el tipo de entrada de datos que vamos a utilizar en el input
+    </p>
+    <ul>
+        <li>Text: me sirve para agregar un texto (breve).
+            Ej:Nombre, apellido </li>
+    </ul>
+    <form action="destino.js" method="post">
+        <label for="nombre">Ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+        <label for="email">Dirección de email</label>
+        <input type="email" name="email" id="email">
+
+        <label for="clave">Ingrese clave</label>
+        <input type="password" name="clave" id="clave">
+
+        <label for="edad">Edad</label>
+        <input type="number" name="edad" id="edad" min="0" max="120">
+
+        <label for="nacimiento">Fecha de nacimiento</label>
+        <input type="date" name="nacimiento" id="nacimiento">
+
+        <label for="comida">Comida ñoquis</label>
+        <input type="radio" name="comida" id="comida" value="ñoquis">
+
+        <label for="comidal">Comida ceviche</label>
+        <input type="radio" name="comida" id="comidal" value="ceviche">
+
+        <label for="comidall">Comida papas fritas</label>
+        <input type="radio" name="comida" id="comidall" value="papas fritas">
+
+        <label for="fútbol">fútbol</label>
+        <input type="checkbox" name="fútbol" id="fútbol">
+
+        <label for="Jockey">Jockey</label>
+        <input type="checkbox" name="Jockey" id="Jockey">
+
+        <label for="color">Paleta de colores</label>
+        <input type="color" name="color" id="color">
+
+        <label for="archivo">Subir un archivo</label>
+        <input type="file" name="archivo" id="archivo">
+
+        <h3>Selector de una lista</h3>
+        <p>Me ayuda a elegir un elemento en una lista de opciones</p>
+
+        <label for="equipos">Seleccionar un equipo</label>
+        <select name="equipos" id="equipos">
+            <option value="">Seleccione un equipo </option>
+            <option value="River">River plate</option>
+            <option value="Argentina">Argentina</option>
+            <input type="submit" value="enviar">
+
+    </form>
+
+    <h2>
+        Organizando los campos
+    </h2>
+    <fieldset>
+        <legend>
+            Datos personales
+        </legend>
+        <label for="nombre">Ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+        <label for="apellido">Ingrese su apellido</label>
+        <input type="text" name="apellido" id="apellido">
+
+        <fieldset>
+            <legend> Domicilio</legend>
+            <div>
+                <label for="calle">Calle</label>
+                <input type="text" name="calle" id="calle">
+                <label for="puerta">Número de puerta </label>
+                <input type="number" name="puerta" id="puerta" min="1">
+            </div>
+            <div>
+                <label for="localidad">Localidad</label>
+                <input type="text" name="localidad" id="localidad">
+                <label for="provincia">Provincia</label>
+                <input type="text" name="provincia" id="provincia">
+            </div>
+
+
+        </fieldset>
+    </fieldset>
+
+    <fieldset>
+        <legend>Comentario / Sugerencia / Reclamo </legend>
+        <label for="mensaje">Escribir el mensaje</label>
+        <textarea name="mensaje" id="mensaje" cols="100" rows="10"></textarea>
+    </fieldset>
+
+
+    <fieldset>
+        <label for="comidas">Ñoquis</label>
+        <input type="checkbox" name="comida" id="comida">
+        <label for="comidas">canelones</label>
+        <input type="checkbox" name="comida" id="comida">
+        <label for="comidas">pizza</label>
+        <input type="checkbox" name="comida" id="comida">
+    </fieldset>
+
+</body>
+
+
+
+</html>
